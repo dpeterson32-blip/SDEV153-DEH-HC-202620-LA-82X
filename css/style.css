@@ -1,6 +1,6 @@
 body {
     background-color: #1e1e2f;
-    color: white;
+    color: rgb(253, 3, 3);
     font-family: Arial, sans-serif;
 }
 
@@ -33,7 +33,7 @@ body {
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
-    color: white;
+    color: rgb(247, 246, 246);
 }
 
 form {
