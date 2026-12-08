@@ -1,67 +1,80 @@
 body {
-    background-image: url("https://cdn1.epicgames.com/offer/428115def4ca4deea9d69c99c5a5a99e/EN_Bungie_D2_S26_OfferLandscape_S1_2560x1440_2560x1440-8727d5a503bbc30d0d822790a269dc75");
+    background-color: #1e1e2f;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #333366;
+    padding: 20px;
+}
+
+h1, h2, h3 {
+    color: gold;
+}
+
+a {
+    color: #00ccff;
+    text-decoration: none;
+}
+
+a:hover {
+    color: yellow;
+}
+
+img {
+    width: 600px;
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+body {
+    background-image: url("https://getwallpapers.com/wallpaper/full/5/f/b/870235-video-game-backgrounds-2560x1440-ipad-retina.jpg");
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
     color: white;
 }
 
-body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    background: #f20202;
-    line-height: 1.6;
-}
-
-header {
-    background: #222;
-    color: rgb(235, 20, 20);
-    padding: 15px;
-}
-
-nav ul {
-    list-style: none;
-    display: flex;
-    gap: 15px;
-    padding: 0;
-}
-
-nav a {
-    color: rgb(247, 4, 4);
-    text-decoration: none;
-}
-
-main {
+form {
+    background-color: #2a2a4a;
     padding: 20px;
+    border-radius: 10px;
+    width: 400px;
 }
 
-table {
-    border-collapse: collapse;
+input, textarea {
     width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
 }
 
-table, th, td {
-    border: 1px solid black;
+input[type="submit"] {
+    background-color: gold;
+    color: black;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
 }
 
-th, td {
-    padding: 10px;
+input[type="submit"]:hover {
+    background-color: orange;
 }
 
-img {
-    width: 100%;
-    max-width: 600px;
+.game-card {
+    background-color: #2a2a4a;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 10px;
 }
 
-footer {
-    background: #222;
-    color: rgb(251, 6, 6);
-    text-align: center;
-    padding: 25px;
+.game-card img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
 }
 
-@media (max-width: 768px) {
-    nav ul {
-        flex-direction: column;
-    }
+.game-card h3 {
+    color: gold;
 }
