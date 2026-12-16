@@ -1,18 +1,27 @@
+/* General Page Styling */
 body {
-    background-color: #1e1e2f;
-    color: rgb(253, 3, 3);
+    background-image: url("https://getwallpapers.com/wallpaper/full/5/f/b/870235-video-game-backgrounds-2560x1440-ipad-retina.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
     font-family: Arial, sans-serif;
+    color: white;
+    margin: 0;
+    padding: 0;
 }
 
+/* Header */
 header {
-    background-color: #333366;
+    background-color: rgba(0, 0, 0, 0.85);
     padding: 20px;
+    text-align: center;
 }
 
 h1, h2, h3 {
     color: gold;
 }
 
+/* Links */
 a {
     color: #00ccff;
     text-decoration: none;
@@ -22,138 +31,88 @@ a:hover {
     color: yellow;
 }
 
+/* Main Content Box */
+.content-box {
+    background-color: rgba(0, 0, 0, 0.90);
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 15px;
+    border: 2px solid gold;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+}
+
+/* Images */
 img {
-    width: 600px;
     max-width: 100%;
+    height: auto;
     border-radius: 10px;
 }
 
-body {
-    background-image: url("https://getwallpapers.com/wallpaper/full/5/f/b/870235-video-game-backgrounds-2560x1440-ipad-retina.jpg");
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
-    color: rgb(247, 246, 246);
-}
-
-form {
-    background-color: #2a2a4a;
-    padding: 20px;
-    border-radius: 10px;
-    width: 400px;
-}
-
-input, textarea {
-    width: 100%;
-    padding: 8px;
-    margin-top: 5px;
-    margin-bottom: 10px;
-}
-
-input[type="submit"] {
-    background-color: gold;
-    color: black;
-    border: none;
-    cursor: pointer;
-    font-weight: bold;
-}
-
-input[type="submit"]:hover {
-    background-color: orange;
-}
-
+/* Game Cards */
 .game-card {
-    background-color: #2a2a4a;
+    background-color: rgba(42, 42, 74, 0.9);
     padding: 15px;
     margin: 20px 0;
     border-radius: 10px;
 }
 
-.game-card img {
-    width: 300px;
-    height: auto;
-    border-radius: 10px;
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: rgba(0, 0, 0, 0.75);
 }
 
-.game-card h3 {
+th,
+td {
+    padding: 12px;
+    border: 1px solid gold;
+    text-align: left;
+}
+
+th {
+    background-color: #333366;
     color: gold;
 }
 
-.content-box {
-    background-color: rgba(0, 0, 0, 0.8);
-    padding: 20px;
-    border-radius: 15px;
-    width: 80%;
-    max-width: 1000px;
-    margin: 20px auto;
-    color: white;
-}
-
-.content-box img {
-    width: 100%;
-    max-width: 750px;
-    border-radius: 10px;
-    display: block;
-    margin: 15px auto;
-}
-
-.content-box {
-    background-color: rgba(0, 0, 0, 0.85);
-    padding: 25px;
-    border-radius: 15px;
-    width: 85%;
-    max-width: 1200px;
-    margin: 20px auto;
-    color: white;
-}
-
-.content-box img {
-    max-width: 100%;
-    border-radius: 10px;
-}
-
-.content-box input,
-.content-box textarea {
-    width: 100%;
-    padding: 10px;
-    box-sizing: border-box;
-}
-
-.content-box {
-    background-color: rgba(0, 0, 0, 0.85);
-    color: white;
-    width: 85%;
-    max-width: 900px;
-    margin: 30px auto;
-    padding: 25px;
-    border-radius: 15px;
-}
-
-.content-box form {
+/* Forms */
+form {
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
 
-.content-box input,
-.content-box textarea {
+input,
+textarea {
     width: 100%;
-    padding: 10px;
+    padding: 12px;
+    box-sizing: border-box;
     border: none;
     border-radius: 5px;
-    box-sizing: border-box;
 }
 
-.content-box button {
+button,
+input[type="submit"] {
     background-color: gold;
     color: black;
-    padding: 12px;
     font-weight: bold;
+    padding: 12px;
     border: none;
     border-radius: 5px;
     cursor: pointer;
 }
 
-.content-box button:hover {
-    background-color: #ffcc00;
+button:hover,
+input[type="submit"]:hover {
+    background-color: orange;
+}
+
+/* Footer */
+footer {
+    background-color: rgba(0, 0, 0, 0.85);
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
 }
